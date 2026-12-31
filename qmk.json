@@ -1,6 +1,6 @@
 {
   "userspace_version": "1.0",
   "build_targets": [
-    ["handwired/rp2040_promicro/promicro_rp2040", "promicro_rp2040_cirque_test"]
+    ["handwired/rp2040_promicro", "promicro_rp2040_cirque_test"]
   ]
 }
