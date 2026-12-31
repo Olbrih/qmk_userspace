@@ -1,0 +1,11 @@
+{
+  "keyboard_name": "Cirque Test",
+  "processor": "RP2040",
+  "bootloader": "rp2040-wear-leveling",
+  "features": {
+    "bootmagic": false,
+    "extrakey": false,
+    "mousekey": true,
+    "nkro": true
+  }
+}
