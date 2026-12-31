@@ -1,6 +1,6 @@
 {
   "userspace_version": "1.0",
   "build_targets": [
-    ["cirque_test", "default"]
+    ["userspace/cirque_test", "default"]
   ]
 }
